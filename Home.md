@@ -10,7 +10,7 @@
 * Jhonatan Mejia Dominguez
 * Jose Luis Contreras Marsiglia
 * Emanuel Angel Marin
-1. Sergio Andres Bermudez Mora
+* Sergio Andres Bermudez Mora
 * David Sierra Higuita
 * Jean Kevin jimenez
 * Jesus Al¿rley Pena Vargas
